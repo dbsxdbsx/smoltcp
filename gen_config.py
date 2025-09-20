@@ -27,7 +27,7 @@ def feature(name, default, min, max, pow2=None):
     )
 
 
-feature("iface_max_addr_count", default=2, min=1, max=8)
+feature("iface_max_addr_count", default=2, min=1, max=256, pow2=8)
 feature("iface_max_multicast_group_count", default=4, min=1, max=1024, pow2=8)
 feature("iface_max_sixlowpan_address_context_count", default=4, min=1, max=1024, pow2=8)
 feature("iface_neighbor_cache_count", default=8, min=1, max=1024, pow2=8)
